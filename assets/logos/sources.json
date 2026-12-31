@@ -76,10 +76,22 @@
       "source_url": "https://www.tencent.com/wp-content/uploads/2022/12/logo@2x.png?2",
       "preparation": "Official asset; resized if necessary.",
       "sha256": "d458314fb499738ca77a8552146de83dfa23327acc4fa427b52da78a9979331c"
+    },
+    {
+      "id": "worldquant",
+      "file": "worldquant.png",
+      "source_url": "https://platform.worldquantbrain.com/apple-touch-icon.png",
+      "preparation": "Original WorldQuant BRAIN platform icon.",
+      "sha256": "7b69db71915253b3da4719c2cb36d9d286e3a9ca934e6a82c0d6e6e5af21e76f"
+    },
+    {
+      "id": "hongqiang",
+      "file": "jinhuwuliang.jpg",
+      "source_url": "https://sxsimg.xiaoyuanzhao.com/C4/9A/C431F61F29E878AC9B36D7792922A49A.jpg",
+      "preparation": "Jinhu Wuliang emblem from its Shixiseng profile, used for the Hongqiang Taihe entry. CSS adjusts the surrounding white space.",
+      "sha256": "65a064f01a3a58485460461762bb35435f8c256ce6905bee3ff02f6e3cffefea",
+      "source_page": "https://www.shixiseng.com/com/com_hlh1shzbveuc"
     }
-  ],
-  "unavailable": [
-    "Hongqiang Taihe: no verified official logo supplied or located."
   ],
   "note": "Taikang uses the group brand emblem, not a separately verified technology-subsidiary logo."
 }
